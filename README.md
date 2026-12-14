@@ -12,3 +12,12 @@
 - `media/screenshots/`: 공개 승인을 받은 실행 화면
 - `media/demo/`: 공개 승인을 받은 시연 영상 또는 링크
 - `restoration/`: 추후 공개 승인을 받은 복원 코드와 변경 이력
+
+## 프로젝트 관리
+
+한양대학교 ERICA 캡스톤 팀 코드마스터는 시선·표정과 한국어 유해 표현 분류를 결합한 개인 맞춤형 웹 필터링을 제안했습니다.
+
+- [프로젝트 배경과 근거](PROJECT_CONTEXT.md)
+- [현재 진행 상태](PROJECT_STATUS.md)
+- [작업 및 동기화 지침](AGENTS.md)
+- [결정 기록](DECISIONS.md)과 [변경 이력](CHANGELOG.md)
