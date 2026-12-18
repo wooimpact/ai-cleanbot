@@ -35,3 +35,12 @@
 - `media/screenshots/`: 공개 승인을 받은 실행 화면
 - `media/demo/`: 공개 승인을 받은 시연 영상 또는 링크
 - `restoration/`: 추후 공개 승인을 받은 복원 코드와 변경 이력
+
+
+## 팀 시연 화면과 모델 출처
+
+![팀 시연: 11개 항목의 민감도 값을 표시한 화면](media/team-sensitivity-demo.jpg)
+
+위 사진은 팀의 민감도 설정 화면입니다. 개인 기여인 눈 특징점 모듈의 실행 화면은 아닙니다.
+
+눈 특징점 모듈을 실행하려면 [dlib 68점 모델 공식 배포처](https://github.com/davisking/dlib-models/blob/master/shape_predictor_68_face_landmarks.dat.bz2)에서 파일을 받아 압축을 푼 뒤 [실행 안내](docs/verification/eye-landmarks.md)의 `--model`에 경로를 지정하세요. 모델 파일은 이 저장소에 포함하지 않습니다. [dlib 모델 안내](https://github.com/davisking/dlib-models#shape_predictor_68_face_landmarksdatbz2)에서 학습 데이터의 상업적 사용 제한을 확인할 수 있습니다.
