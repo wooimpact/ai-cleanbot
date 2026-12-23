@@ -54,7 +54,7 @@
 
 ## 코드
 
-당시 원본 코드가 남아 있지 않아, 아래 코드는 2026년에 생성형 AI를 활용해 복원하거나 재구현했습니다.
+아래 코드는 2026년에 생성형 AI를 활용해 복원하거나 재구현했습니다.
 
 | 파일 | 내용 | 확인한 범위 |
 | --- | --- | --- |
@@ -66,7 +66,7 @@ pip install pytest
 python -m pytest restoration -v
 ```
 
-편차를 0~100점으로 바꾸는 직선 변환과 최소 유효 촬영 3회 기준은 원본 기록이 없어 재구현하면서 정한 값입니다.
+편차를 0~100점으로 바꾸는 직선 변환과 최소 유효 촬영 3회 기준은 재구현하면서 정한 값입니다.
 
 눈 특징점 모듈을 실행하려면 [dlib 68점 모델](https://github.com/davisking/dlib-models/blob/master/shape_predictor_68_face_landmarks.dat.bz2)을 받아 압축을 푼 뒤 `--model`에 경로를 지정하세요. 모델 파일은 저장소에 포함하지 않으며, [dlib 모델 안내](https://github.com/davisking/dlib-models#shape_predictor_68_face_landmarksdatbz2)에서 학습 데이터의 상업적 사용 제한을 확인할 수 있습니다.
 
